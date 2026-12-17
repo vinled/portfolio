@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Vinicius Ledesma: Design, Publicidade &amp; Vídeo</title>
+<meta name="description" content="Portfólio de Vinicius Ledesma: publicidade automotiva, criativos para tráfego pago, identidade visual, social media, fotografia, vídeo e UI. Santos/SP, 100% remoto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F6F3; --ink:#151A18; --muted:#68706B; --line:#DCDDD6;
+  --accent:#0C5B47; --dark:#0B1713; --dark-muted:#9DB3AA;
+  --font:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+button{min-height:36px;font-family:inherit}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+@media(max-width:640px){.wrap{padding:0 20px}}
+h1,h2{font-weight:600;line-height:1.04;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(2.1rem,5vw,3.4rem)}
+h2 em{font-style:italic;font-weight:500;color:var(--accent)}
+section{padding:170px 0 0}
+section[id]{scroll-margin-top:70px}
+.index{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.head{display:grid;grid-template-columns:1.2fr .8fr;gap:28px 64px;align-items:end;border-top:1px solid var(--line);padding-top:36px}
+.head .lead{color:var(--muted);font-size:1.06rem;line-height:1.6;margin:0;max-width:42ch;justify-self:end}
+@media(max-width:820px){.head{grid-template-columns:1fr}.head .lead{justify-self:start}}
+figure{margin:0}
+figcaption{color:var(--muted);font-size:.92rem;line-height:1.55;margin-top:16px;max-width:64ch}
+figcaption b{color:var(--ink);font-weight:600}
+.big-img{width:100%;height:auto;display:block;border-radius:10px;cursor:zoom-in;border:0;padding:0;background:none;overflow:hidden}
+.big-img img{width:100%;height:auto;display:block;transition:transform .7s cubic-bezier(.25,.1,.25,1)}
+.big-img:hover img{transform:scale(1.01)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+.stack{display:grid;gap:110px;margin-top:84px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:baseline;gap:30px;padding-top:18px;padding-bottom:18px}
+.brand{font-size:1rem;font-weight:600;letter-spacing:-.02em;margin-right:auto}
+.brand span{font-family:var(--mono);font-weight:400;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:12px}
+nav a{text-decoration:none;font-size:.9rem;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+nav a.cta{color:var(--accent);font-weight:600}
+@media(max-width:820px){nav a:not(.cta){display:none}.brand span{display:none}}
+
+/* hero */
+.hero{padding:120px 0 0}
+.hero h1{font-size:clamp(3rem,8.5vw,6.2rem);max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--accent)}
+.hero .role{font-size:clamp(1.15rem,2.4vw,1.4rem);line-height:1.5;letter-spacing:-.01em;margin:36px 0 0;max-width:46ch;color:var(--muted)}
+.hero .meta{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:28px 0 0}
+.hero .cta{display:flex;gap:14px 34px;flex-wrap:wrap;align-items:center;margin-top:40px}
+.btn{display:inline-flex;align-items:center;border:1px solid var(--ink);background:var(--ink);color:var(--paper);
+  border-radius:999px;padding:13px 28px;font-size:.98rem;font-weight:500;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s}
+.btn:hover{background:var(--accent);border-color:var(--accent)}
+.link{font-size:.98rem;font-weight:500;color:var(--accent);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.link:hover{color:var(--ink)}
+.hero-figure{margin-top:88px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;border-top:1px solid var(--line);margin-top:88px;padding-top:32px}
+.stat b{display:block;font-size:1.5rem;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.stat span{display:block;margin-top:6px;font-size:.88rem;color:var(--muted);line-height:1.45}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+
+/* tráfego pago */
+.ads{display:grid;grid-template-columns:1fr 1fr;gap:88px 40px;margin-top:84px}
+@media(max-width:700px){.ads{grid-template-columns:1fr}}
+.ads figure img{aspect-ratio:4/5;object-fit:cover}
+
+/* whatsapp */
+.whats{background:var(--dark);color:#EDF2EF;margin-top:170px;padding:150px 0}
+.whats .head{border-top-color:rgba(255,255,255,.16)}
+.whats .index{color:#4CC38A}
+.whats h2 em{color:#4CC38A}
+.whats .lead{color:var(--dark-muted)}
+.whats figcaption{color:var(--dark-muted)}
+.whats figcaption b{color:#EDF2EF}
+.whats figcaption a{color:#4CC38A;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+
+/* social / marca */
+.rebrand{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.rebrand{grid-template-columns:1fr}}
+.rebrand .box{background:var(--dark);border-radius:10px;padding:72px 36px 44px;text-align:center}
+.rebrand .logo{display:flex;align-items:center;justify-content:center;gap:16px;min-height:72px}
+.rebrand .logo img{height:46px;width:auto;display:block}
+.rebrand .wordmark{white-space:nowrap;line-height:1}
+.rebrand .antes .wordmark{color:#1B9BD8;font-weight:700;font-size:clamp(1.35rem,3.4vw,1.9rem);letter-spacing:.015em}
+.rebrand .depois .wordmark{font-weight:600;font-size:clamp(1.6rem,4vw,2.3rem);letter-spacing:-.02em}
+.rebrand .depois .wordmark .c{color:#29ABE2}
+.rebrand .depois .wordmark .w{color:#fff}
+.rebrand .box figcaption{margin:40px auto 0;color:var(--dark-muted);max-width:34ch}
+.rebrand .box figcaption b{color:#EDF2EF}
+@media(max-width:560px){.rebrand .box{padding:52px 20px 36px}.rebrand .logo{gap:12px;min-height:56px}.rebrand .logo img{height:40px}
+.rebrand .antes .wordmark{font-size:1.08rem}.rebrand .depois .wordmark{font-size:1.5rem}}
+
+/* autoral */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:84px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card .thumb{aspect-ratio:4/5;background:var(--dark);overflow:hidden;cursor:zoom-in;border:0;padding:0;width:100%;border-radius:10px;display:block}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.25,.1,.25,1)}
+.card .thumb:hover img{transform:scale(1.015)}
+.tag{display:block;margin-top:20px;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{margin:8px 0 0;font-size:1.15rem;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.card p{margin:6px 0 0;color:var(--muted);font-size:.94rem;line-height:1.55}
+.card a{color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.youtube{margin-top:72px;color:var(--muted);font-size:1rem;max-width:62ch}
+.youtube b{color:var(--ink);font-weight:600}
+
+/* experiência */
+.timeline{margin-top:72px;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:34px 0;border-bottom:1px solid var(--line)}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}}
+.job .when{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:6px}
+.job h3{margin:0;font-size:1.25rem;font-weight:600;letter-spacing:-.018em}
+.job .where{color:var(--accent);font-size:.95rem;font-weight:500;margin:4px 0 10px}
+.job p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.6;max-width:64ch}
+.tools{margin-top:44px;color:var(--muted);font-size:.98rem;line-height:1.9;max-width:72ch}
+.tools b{color:var(--ink);font-weight:600}
+
+/* contato */
+.contact{background:var(--dark);color:#EDF2EF;margin-top:170px;padding:150px 0 calc(80px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.contact h2{font-size:clamp(2.6rem,7vw,5rem)}
+.contact h2 em{color:#4CC38A}
+.contact .lead{color:var(--dark-muted);font-size:1.12rem;line-height:1.6;margin:32px 0 0;max-width:48ch}
+.contact .mail{display:inline-block;margin-top:56px;font-size:clamp(1.4rem,4.5vw,2.4rem);font-weight:600;letter-spacing:-.02em;
+  color:#EDF2EF;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:1px;text-decoration-color:#4CC38A;word-break:break-all}
+.contact .mail:hover{color:#4CC38A}
+.contact .phone{display:block;margin-top:18px;color:var(--dark-muted);font-size:1.05rem;text-decoration:none}
+.contact .phone:hover{color:#EDF2EF}
+.contact .links{margin-top:64px;padding-top:36px;border-top:1px solid rgba(255,255,255,.16);
+  display:flex;gap:12px 34px;flex-wrap:wrap;font-size:.95rem;color:var(--dark-muted)}
+.contact .links a{color:#EDF2EF;text-decoration:none;padding:4px 0}
+.contact .links a:hover{color:#4CC38A}
+footer{background:var(--dark);color:var(--dark-muted);font-size:.85rem;padding:0 0 36px}
+footer .wrap{border-top:1px solid rgba(255,255,255,.16);padding-top:24px;display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:space-between}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(8,14,11,.96);display:none;align-items:center;justify-content:center;padding:20px}
+.lightbox.open{display:flex}
+.lightbox figure{margin:0;max-width:min(920px,100%);text-align:center}
+.lightbox img{max-width:100%;max-height:80vh;border-radius:8px}
+.lightbox figcaption{color:#EDF2EF;margin:16px auto 0;font-size:.95rem}
+.lightbox .close{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;
+  background:rgba(255,255,255,.14);color:#fff;font-size:1.1rem;cursor:pointer}
+@media print{nav{display:none!important} section{padding-top:32px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navegação do portfólio">
+  <div class="wrap">
+    <span class="brand">Vinicius Ledesma<span>Portfólio</span></span>
+    <a href="#publicidade">Publicidade</a>
+    <a href="#trafego">Tráfego pago</a>
+    <a href="#whatsapp">WhatsApp</a>
+    <a href="#social">Social &amp; marca</a>
+    <a href="#experiencia">Experiência</a>
+    <a class="cta" href="#contato">Contato ↗</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Arte que para o dedo. Publicidade que <em>vende.</em></h1>
+    <p class="role">Designer visual e produtor audiovisual. Fotografo, trato, desenho o anúncio e edito o vídeo, para concessionárias, imobiliárias e marcas.</p>
+    <p class="meta">Santos/SP · Remoto · Português e inglês avançado</p>
+    <div class="cta">
+      <a class="btn" href="#publicidade">Ver trabalhos</a>
+      <a class="link" href="https://www.behance.net/viniledesma" target="_blank" rel="noopener">Behance ↗</a>
+      <a class="link" href="#contato">Falar comigo</a>
+    </div>
+    <figure class="hero-figure">
+      <button class="big-img" type="button" data-lightbox="assets/behance-bmw-320i.jpg" data-caption="BMW 320i Sport 2022, publicidade para a Hatsue Veículos. Fotografia em locação em Santos, tratamento e direção de arte meus.">
+        <img src="assets/behance-bmw-320i.jpg" alt="Anúncio da BMW 320i Sport azul na orla de Santos, com chamadas de painel digital, motor 2.0 turbo e faróis full LED">
+      </button>
+      <figcaption><b>BMW 320i Sport, Hatsue Veículos.</b> Foto, tratamento e arte meus. O projeto mais visto do meu Behance.</figcaption>
+    </figure>
+    <div class="stats" aria-label="Números do trabalho">
+      <div class="stat"><b>10+ anos</b><span>de identidade, conteúdo e publicidade</span></div>
+      <div class="stat"><b>16 projetos</b><span>no Behance: auto, imóveis, UI e web</span></div>
+      <div class="stat"><b>3 perfis</b><span>desenhados por mim no Instagram</span></div>
+      <div class="stat"><b>Foto ao anúncio</b><span>captação, arte e vídeo na mesma mão</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="publicidade" class="wrap">
+  <div class="head">
+    <div>
+      <p class="index">01 · Publicidade automotiva</p>
+      <h2>O carro é o produto. A <em>tipografia,</em> o argumento.</h2>
+    </div>
+    <p class="lead">Peças fotografadas em Santos, entre cliente e projeto pessoal. Uma ideia gráfica por peça, lida em um segundo.</p>
+  </div>
+  <div class="stack">
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/behance-mini-cooper.jpg" data-caption="Mini Cooper, “O compacto que pensa grande” · projeto pessoal autoral. Arte feita para mim mesmo, sem cliente nem loja: uni minha paixão por fotografia e publicidade. A foto e a montagem são minhas, com tipografia em camadas atrás do carro em prédio histórico de Santos.">
+        <img src="assets/behance-mini-cooper.jpg" alt="Arte autoral do Mini Cooper verde com o nome repetido em letras gigantes verdes e a frase O compacto que pensa grande" loading="lazy">
+      </button>
+      <figcaption><b>Mini Cooper · projeto pessoal.</b> Foto e montagem minhas, sem cliente nem loja. O nome vira cenário, em três camadas de verde.</figcaption>
+    </figure>
+    <div class="duo">
+      <figure>
+        <button class="big-img" type="button" data-lightbox="assets/behance-audi-q3.jpg" data-caption="Audi Q3 2020, cor exclusiva contra colunas de pedra. Chamada: “Mais do que um carro, uma extensão do seu estilo de vida”.">
+          <img src="assets/behance-audi-q3.jpg" alt="Anúncio do Audi Q3 laranja em frente a colunas de pedra" loading="lazy">
+        </button>
+        <figcaption><b>Audi Q3.</b> A cor do carro contra a pedra do centro histórico.</figcaption>
+      </figure>
+      <figure>
+        <button class="big-img" type="button" data-lightbox="assets/behance-jeep-compass.jpg" data-caption="Jeep Compass 2023 · projeto pessoal autoral. Arte feita para mim mesmo, sem cliente nem loja: uni minha paixão por fotografia e publicidade. A foto e a montagem são minhas, em rua histórica de Santos, com bloco vermelho de ano e fotos de detalhe dos equipamentos.">
+          <img src="assets/behance-jeep-compass.jpg" alt="Arte autoral do Jeep Compass prata em rua histórica de Santos, com fotos de detalhe do som, teto solar e câmbio" loading="lazy">
+        </button>
+        <figcaption><b>Jeep Compass · projeto pessoal.</b> Foto e montagem minhas. A ficha técnica vira desejo.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="trafego" class="wrap">
+  <div class="head">
+    <div>
+      <p class="index">02 · Criativos para tráfego pago</p>
+      <h2>Preço, bairro e desejo antes do <em>clique.</em></h2>
+    </div>
+    <p class="lead">Desenho os criativos das campanhas de Meta Ads que eu mesmo opero. Quem clica já sabe o que está pedindo.</p>
+  </div>
+  <div class="ads">
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/criativo-piscina-cobertura.jpg" data-caption="“Piscina na cobertura”, criativo Meta Ads, Boqueirão/Santos. Um benefício, uma foto, preço e CTA.">
+        <img src="assets/criativo-piscina-cobertura.jpg" alt="Criativo de anúncio com piscina na cobertura de prédio no Boqueirão, em Santos, preço de R$ 730.000" loading="lazy">
+      </button>
+      <figcaption><b>“Piscina na cobertura”.</b> Um benefício por peça.</figcaption>
+    </figure>
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/criativo-cobertura-vila-rica.jpg" data-caption="Cobertura duplex na Vila Rica, criativo de alto padrão com foto principal, ambientes de apoio e preço em destaque.">
+        <img src="assets/criativo-cobertura-vila-rica.jpg" alt="Criativo de cobertura duplex na Vila Rica, Santos, com piscina privativa e preço de R$ 4.500.000" loading="lazy">
+      </button>
+      <figcaption><b>Alto padrão sem gritar.</b> R$ 4,5 milhões pedem discrição.</figcaption>
+    </figure>
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/criativo-garden-marape.jpg" data-caption="Apartamento garden no Marapé, criativo Meta Ads com a mesa de madeira como protagonista e especificações na arte.">
+        <img src="assets/criativo-garden-marape.jpg" alt="Criativo de apartamento garden no Marapé, Santos, com mesa de madeira em primeiro plano e preço de R$ 1.380.000" loading="lazy">
+      </button>
+      <figcaption><b>“Seu espaço para viver e receber”.</b> A foto vende o ritual, a arte entrega os dados.</figcaption>
+    </figure>
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/criativo-boqueirao-vista-mar.jpg" data-caption="“Vista para o mar”, criativo Meta Ads no Boqueirão, foto em cima e painel verde com preço e especificações embaixo.">
+        <img src="assets/criativo-boqueirao-vista-mar.jpg" alt="Criativo de apartamento no Boqueirão com vista para o mar e painel verde com preço de R$ 1.030.000" loading="lazy">
+      </button>
+      <figcaption><b>Sistema, não peça solta.</b> A campanha inteira reconhecível de relance.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="whatsapp" class="whats">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="index">03 · UI/UX, conceito autoral</p>
+        <h2>E se o WhatsApp fosse <em>assim?</em></h2>
+      </div>
+      <p class="lead">Minha releitura do app que o Brasil usa todo dia: modo escuro de verdade, stories nas conversas e a cor da marca na tela.</p>
+    </div>
+    <div class="stack">
+      <figure>
+        <button class="big-img" type="button" data-lightbox="assets/behance-whatsapp-redesign.jpg" data-caption="WhatsApp Redesign Concept, tela de conversas em modo escuro, com stories no topo e verde da marca em destaque.">
+          <img src="assets/behance-whatsapp-redesign.jpg" alt="Conceito de redesign do WhatsApp: celular com lista de conversas em modo escuro sobre fundo preto, com o nome WhatsApp em verde gigante" loading="lazy">
+        </button>
+        <figcaption><b>WhatsApp Redesign Concept (2022).</b> <a href="https://www.behance.net/gallery/154986515/WhatsApp-Redesign-Concept-UIUX" target="_blank" rel="noopener">Ver no Behance ↗</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="social" class="wrap">
+  <div class="head">
+    <div>
+      <p class="index">04 · Social media &amp; marca</p>
+      <h2>Sistema visual, não post <em>solto.</em></h2>
+    </div>
+    <p class="lead">Identidade e conteúdo com a mesma cara, semana após semana. Do logo ao feed, do feed ao site.</p>
+  </div>
+  <div class="stack">
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/behance-itbi.jpg" data-caption="“O que é ITBI?”, carrossel educativo da Família Capital, com ponto de interrogação em neon vermelho.">
+        <img src="assets/behance-itbi.jpg" alt="Carrossel educativo sobre ITBI com ponto de interrogação em neon vermelho sobre fundo azul-marinho" loading="lazy">
+      </button>
+      <figcaption><b>“O que é ITBI?”</b> Educação tributária com cara de capa de revista.</figcaption>
+    </figure>
+    <div class="rebrand">
+      <figure class="box antes">
+        <div class="logo" role="img" aria-label="Logo antiga da Família Capital, em caixa alta ciano">
+          <img src="assets/simbolo-familia-antes.png" alt="" loading="lazy">
+          <span class="wordmark">FAMÍLIA CAPITAL</span>
+        </div>
+        <figcaption><b>Antes.</b> Caixa alta e genérica.</figcaption>
+      </figure>
+      <figure class="box depois">
+        <div class="logo" role="img" aria-label="Logo nova da Família Capital, em minúsculas, com símbolo de coração em espiral azul">
+          <img src="assets/simbolo-familia-depois.png" alt="" loading="lazy">
+          <span class="wordmark"><span class="c">família</span><span class="w">capital</span></span>
+        </div>
+        <figcaption><b>Depois.</b> Minúsculas, símbolo próprio, rebranding completo.</figcaption>
+      </figure>
+    </div>
+    <figure>
+      <button class="big-img" type="button" data-lightbox="assets/behance-site-familia.jpg" data-caption="Site da Família Capital, hero escuro com busca de imóveis, em mockup de notebook. Um de sete sites que desenhei em WordPress.">
+        <img src="assets/behance-site-familia.jpg" alt="Mockup de notebook com o site da Família Capital, busca de imóveis sobre foto noturna da cidade" loading="lazy">
+      </button>
+      <figcaption><b>Web também.</b> Um de sete sites desenhados e publicados em WordPress.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="autoral" class="wrap">
+  <div class="head">
+    <div>
+      <p class="index">05 · Projetos autorais</p>
+      <h2>Três perfis. Três <em>linguagens.</em></h2>
+    </div>
+    <p class="lead">É onde testo ideia antes de vender ideia.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <button class="thumb" type="button" data-lightbox="assets/cobertura-01.jpg" data-caption="Cobertura duplex vista mar, capa de carrossel editorial da Painel Connect.">
+        <img src="assets/cobertura-01.jpg" alt="Capa de carrossel de cobertura duplex em Santos com vista para o mar" loading="lazy">
+      </button>
+      <span class="tag">Painel Connect · Editorial</span>
+      <h3>Cobertura duplex vista mar</h3>
+      <p>Carrossel de oito slides, um momento de morar por tela.</p>
+      <p><a href="https://www.instagram.com/painelconnect.imoveis/" target="_blank" rel="noopener">@painelconnect.imoveis ↗</a></p>
+    </article>
+    <article class="card">
+      <button class="thumb" type="button" data-lightbox="assets/postnamao-identidade.jpg" data-caption="Post Na Mão, dica para corretores na identidade azul-marinho e laranja do produto que criei.">
+        <img src="assets/postnamao-identidade.jpg" alt="Arte do Post Na Mão sobre identidade do corretor sem esconder a foto do imóvel" loading="lazy">
+      </button>
+      <span class="tag">Post Na Mão · Produto próprio</span>
+      <h3>Um SaaS desenhado por mim</h3>
+      <p>Identidade, interface e conteúdo do produto.</p>
+      <p><a href="https://www.instagram.com/postnamaobr/" target="_blank" rel="noopener">@postnamaobr ↗</a></p>
+    </article>
+    <article class="card">
+      <button class="thumb" type="button" data-lightbox="assets/carros-columbus.jpg" data-caption="Italdesign Columbus, capa de carrossel do Carros Diferentes.">
+        <img src="assets/carros-columbus.jpg" alt="Capa de carrossel sobre o Italdesign Columbus, minivan V12 de dois andares" loading="lazy">
+      </button>
+      <span class="tag">Carros Diferentes · Autoral</span>
+      <h3>Italdesign Columbus, o iate V12</h3>
+      <p>Enciclopédia de carros conceito em carrossel.</p>
+      <p><a href="https://www.instagram.com/carros.diferentes/" target="_blank" rel="noopener">@carros.diferentes ↗</a></p>
+    </article>
+  </div>
+  <p class="youtube"><b>E no YouTube,</b> documentários calmos sobre tecnologia nostálgica. Roteiro, filmagem, edição e capas meus, com vídeo passando de 4,7 mil visualizações.</p>
+</section>
+
+<section id="experiencia" class="wrap">
+  <div class="head">
+    <div>
+      <p class="index">06 · Trajetória</p>
+      <h2>Experiência</h2>
+    </div>
+    <p class="lead">Publicidade e Propaganda (UNISANTA). Intercâmbio de inglês em Dublin.</p>
+  </div>
+  <div class="timeline">
+    <div class="job">
+      <div class="when">Atual</div>
+      <div>
+        <h3>Criação visual, vídeo e mídia paga</h3>
+        <p class="where">Painel Connect Imóveis · Santos/SP</p>
+        <p>Foto e vídeo de imóveis, social media de três perfis e Meta Ads com criativos próprios. Um escopo de três funções numa pessoa só.</p>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">2018 a 2023</div>
+      <div>
+        <h3>Designer visual e comunicação digital</h3>
+        <p class="where">Família Capital · Santos/SP</p>
+        <p>Identidade, Instagram, site e peças publicitárias para os setores imobiliário e automotivo.</p>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">2016 a 2018</div>
+      <div>
+        <h3>Comunicação e criação visual</h3>
+        <p class="where">Grupo Cesari · Santos/SP</p>
+        <p>Peças institucionais e campanhas internas para um grande grupo logístico.</p>
+      </div>
+    </div>
+  </div>
+  <p class="tools"><b>Ferramentas:</b> Photoshop · Lightroom · Capture One · Figma · CapCut · Canva · Meta Ads · Meta Business Suite · IA generativa (Gemini, ChatGPT) · Codex · AntiGravity · WordPress · CRM · GitHub</p>
+</section>
+</main>
+
+<section id="contato" class="contact">
+  <div class="wrap">
+    <p class="index" style="color:#4CC38A">07 · Contato</p>
+    <h2>Vamos <em>conversar?</em></h2>
+    <p class="lead">Procuro trabalho remoto em design, publicidade e vídeo. Se o seu time precisa de quem fotografa, desenha o criativo, edita o vídeo e entende o anúncio, me chama.</p>
+    <a class="mail" href="mailto:viniciusjrl@me.com?subject=Portf%C3%B3lio%20de%20design%3A%20Vinicius%20Ledesma">viniciusjrl@me.com</a>
+    <a class="phone" href="tel:+5513991340510">(13) 99134-0510 · Santos/SP, remoto</a>
+    <div class="links">
+      <a href="https://www.behance.net/viniledesma" target="_blank" rel="noopener">behance.net/viniledesma</a>
+      <a href="https://vinled.github.io/" target="_blank" rel="noopener">vinled.github.io</a>
+      <a href="https://github.com/vinled" target="_blank" rel="noopener">github.com/vinled</a>
+      <a href="https://www.instagram.com/painelconnect.imoveis/" target="_blank" rel="noopener">@painelconnect.imoveis</a>
+      <a href="https://www.instagram.com/postnamaobr/" target="_blank" rel="noopener">@postnamaobr</a>
+      <a href="https://www.instagram.com/carros.diferentes/" target="_blank" rel="noopener">@carros.diferentes</a>
+      <span>YouTube: @viniciusledesma</span>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Vinicius Ledesma</span><span>Design, publicidade, fotografia e vídeo · Santos/SP</span></div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+  <button class="close" id="lightboxClose" type="button" aria-label="Fechar">✕</button>
+  <figure><img id="lightboxImg" alt=""><figcaption id="lightboxCap"></figcaption></figure>
+</div>
+
+<script>
+(function(){
+  var lightbox=document.getElementById('lightbox');
+  var lbImg=document.getElementById('lightboxImg');
+  var lbCap=document.getElementById('lightboxCap');
+  function closeLightbox(){ lightbox.classList.remove('open'); lbImg.removeAttribute('src'); }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-lightbox]');
+    if(!btn)return;
+    var img=btn.querySelector('img');
+    lbImg.src=btn.getAttribute('data-lightbox');
+    lbImg.alt=img?img.alt:'';
+    lbCap.textContent=btn.getAttribute('data-caption')||'';
+    lightbox.classList.add('open');
+  });
+  document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+  lightbox.addEventListener('click',function(e){ if(e.target===lightbox)closeLightbox(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape')closeLightbox(); });
+
+})();
+</script>
+</body>
+</html>
